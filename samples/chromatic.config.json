@@ -1,0 +1,10 @@
+{
+  "projectId": "Project:65f0a1b2c3d4e5f678901234",
+  "projectToken": "chpt_live_sample_99112233",
+  "buildScriptName": "build-storybook",
+  "onlyChanged": true,
+  "externals": ["public/**"],
+  "exitZeroOnChanges": true,
+  "autoAcceptChanges": "main",
+  "zip": true
+}
